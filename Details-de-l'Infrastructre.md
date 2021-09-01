@@ -2,7 +2,7 @@
 
 ## Schema
 
-![AWS-Infrastructure](https://app.cloudcraft.co/view/4befe7f3-3b9d-4b03-ae85-cc02e00c1dd7?key=PDuLGVWr-l5RE-c3oZBjtw&interactive=true&embed=true)
+![AWS-Infrastructure](https://i.ibb.co/kQp2Yxb/GoBot.png)
 
 ## Vue d’ensemble
 
