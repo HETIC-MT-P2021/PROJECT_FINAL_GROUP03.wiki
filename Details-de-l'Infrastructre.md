@@ -69,7 +69,7 @@ Cette pipeline permet d'automatiser le déploiement sur nos environnements `deve
 
 Elle est dupliquée selon nos applications front et back.
 
-Il y a 4 pipelines, lors d'un push sur la branche develop ou main, elles sont déclanchées pour correspondre aux environnements associés. (2 branches, 2 instances d'application front/back)
+Il y a 4 pipelines, lors d'un push sur la branche develop ou main, elles sont déclanchées pour correspondre aux environnements associés. (2 branches => 2 environnements, 2 instances d'application front/back)
 
 Nous utilisons deux cloud provider, [https://dashboard.heroku.com/](Heroku) pour le back, [https://www.netlify.com](Netlify) pour le front.
 
