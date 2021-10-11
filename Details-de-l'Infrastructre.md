@@ -5,6 +5,7 @@
 ![AWS-Infrastructure](https://i.ibb.co/kQp2Yxb/GoBot.png)
 
 ## Vue d’ensemble
+> Notice: Cette documentation ne représente pas l'infrastructure implémentée actuellement, elle définit une reflexion en utilisant le provider [AWS](https://aws.amazon.com/fr/) 
 
 L’instance Route53 est un serveur DNS convertissant nos adresses IP en nom de domaine.
 Ensuite un premier Load Balancer vient équilibrer la charge des requêtes effectuées vers le front-end web. Un second depuis le front-end vers le bot api, ces deux Load Balancer permettent à nos instances de se dupliquer dans la cas où la limite de charge est atteinte grâce à nos Auto Scaling group.
@@ -51,12 +52,27 @@ Service Elasticache:
 
 ### CI:
 Une pipeline d'intégration continue se charge d’effectuer une passe de tests d’assurance qualités:
-Linter
-Dépendances
-Build
-Code smell
-Vulnérabilités
-Tests unitaires
-    Cette pipeline sera déclenchée sur chaque Pull Request et sur chaque modification de nos branches ‘dev’, ‘preprod’, ‘prod’
+
+- Linter
+- Dépendances
+- Build
+- Code smell
+- Tests unitaires
+
+    
+Cette pipeline est dupliquée selon nos applications front et back. 
+Elles sont déclenchées à chaque Pull Request impactant 'main' et 'develop' en observant les modification du code source front ou back.
 
 ### CD:
+
+Cette pipeline permet d'automatiser le déploiement sur nos environnements `develop` et `prod` en adéquation avec les branches develop et main si la CI ne renvoie pas d'erreurs.
+
+Elle est dupliquée selon nos applications front et back.
+
+Il y a 4 pipelines, lors d'un push sur la branche develop ou main, elles sont déclanchées pour correspondre aux environnements associés. (2 branches, 2 instances d'application front/back)
+
+Nous utilisons deux cloud provider, [https://dashboard.heroku.com/](Heroku) pour le back, [https://www.netlify.com](Netlify) pour le front.
+
+### Schema du processus
+
+![Infrastructure-Scheme](https://i.ibb.co/gTXQgvb/Screenshot-2021-10-11-at-10-10-18.png)
