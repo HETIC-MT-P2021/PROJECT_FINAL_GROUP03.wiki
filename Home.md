@@ -3,7 +3,7 @@
 Assistant personnalisé discord, permettant une gestion du serveur par un admin, et destiné principalement aux joueurs qui veulent pouvoir améliorer l’expérience sur leur serveur avec des commandes simples. 
 L’interface graphique sera utilisée pour gérer des tâches automatisée par le bot qui peuvent être difficile ou laborieuse par commande tel que: une attribution automatique des rôles en fonction d’un évènement particulier, la création de messages automatiques réguliers et leur modification, la création d’embed message (format de message discord spécifique dont la création demande beaucoup de champs à rentrer)
 
-##Périmètre
+## Périmètre
 
 Le bot doit pouvoir être ajouté sur plusieurs canaux, pour chaque canal il devra y avoir au minimum 1 administrateur,
 l’interface front sera accessible à tout utilisateur de discord, en revanche elle ne laissera apparaître que les chats où l’utilisateur courant est administrateur.
