@@ -9,25 +9,25 @@ Le bot doit pouvoir être ajouté sur plusieurs canaux, pour chaque canal il dev
 l’interface front sera accessible à tout utilisateur de discord, en revanche elle ne laissera apparaître que les chats où l’utilisateur courant est administrateur.
 
 Pour chaque chat, possibilité d’ajouter le bot s’il n’est pas dessus, possibilité également de gérer: 
-* message de bienvenue aux nouveaux utilisateurs
-* encart communautaire
+* message de bienvenue aux nouveaux utilisateurs :heavy_check_mark: 
+* encart communautaire (gestion des anniversaires) :heavy_check_mark:
 * gestion des niveaux utilisateurs
 * sondages
 * commandes personnalisées (optionnel)
-* Ouverture discord dans le navigateur avec une commande
+* Ouverture discord dans le navigateur avec une commande :heavy_check_mark:
 
 
-## Features proposer
-* Message de bienvenue personnalisé
+## Features proposées
+* Message de bienvenue personnalisé :heavy_check_mark:
 * Gestion des rôles utilisateurs (auto)
 * Gestion des niveaux utilisateur
-* Commande help (message personnalisable ?)
+* Commande help (message personnalisable ?) :heavy_check_mark:
 
 ## Features optionnelles (dans l'avenir)
-* Modération auto
+* Modération auto :heavy_check_mark:
 * Gestion de musique dans channel vocal
 * Sondages
-* Encart communautaire
+* Encart communautaire :heavy_check_mark:
 * Stats utilisateur sur un jeu
 * Créateur de commandes personnalisées par un admin
 
